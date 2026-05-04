@@ -31,7 +31,7 @@ without pulling gigabytes over USB unnecessarily.
 
 ## Quick start
 
-\`\`\`bash
+```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
@@ -44,7 +44,7 @@ python src/parity.py --old data/manifests/source.sqlite \\
                      --new data/manifests/target.sqlite \\
                      --out data/reports/
 python src/categorize_parity.py
-\`\`\`
+```
 
 ## Tools
 
